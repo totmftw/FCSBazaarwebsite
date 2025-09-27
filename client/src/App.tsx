@@ -9,6 +9,7 @@ import Header from "@/components/Header";
 import HeroSection from "@/components/HeroSection";
 import ProductCategories from "@/components/ProductCategories";
 import BrandPartnership from "@/components/BrandPartnership";
+import AboutSection from "@/components/AboutSection";
 import TargetCustomers from "@/components/TargetCustomers";
 import QuoteRequest from "@/components/QuoteRequest";
 import Footer from "@/components/Footer";
@@ -21,6 +22,7 @@ function HomePage() {
         <HeroSection />
         <ProductCategories />
         <BrandPartnership />
+        <AboutSection />
         <TargetCustomers />
         <QuoteRequest />
       </main>
